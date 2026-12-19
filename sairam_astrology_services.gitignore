@@ -1,8 +1,0 @@
-*.iml
-.gradle/
-local.properties
-.idea/
-**/build/
-.env
-**/.env
-node_modules/
